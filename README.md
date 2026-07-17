@@ -36,6 +36,9 @@ npm run build
 npm run preview
 ```
 
+## Live Demo
+[streamflix-watch.vercel.app](https://streamflix-watch.vercel.app)
+
 ## Notes
 - The TMDB API is **free** — create an account, request an API key under Settings → API.
 - No backend required; everything runs in the browser.
